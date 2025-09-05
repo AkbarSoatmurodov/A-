@@ -1,0 +1,338 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+}   
+.header{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+.card1{
+    width: 59px;
+    height: 20px;
+    margin-left: -150px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin-right: -200px;
+} 
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+}
+.btn{
+    background-color: rgb(26, 154, 209);
+    color: white;
+    border-radius: 10px;
+    padding-top: 5px;
+    padding-bottom: 3px;
+    padding-left: 5px;
+    padding-right: 5px
+}
+iframe{
+    width: 458px;
+    height: 258px;
+    margin-left: 80px;
+    margin-right: 20px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    border-radius: 10px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    gap: 120px;
+}
+h1{
+    font-size: 30px;
+    margin-left: 80px;
+    margin-top: 97px;
+    margin-bottom: 16px;
+}
+p{
+    font-size: 16px;
+    margin-left: 80px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+.btn2{
+    font-size: 16px;
+    width: 232px;
+    height: 40px;
+    background-color: rgb(26, 154, 209);
+    color: white;
+    border-radius: 10px;
+    margin-left: 80px;
+    margin-top: 16px;
+    margin-bottom: 97px;
+}
+.xizmatlar{
+    font-size: 24px;
+    text-align: center; 
+    margin-top: 56px;
+    margin-bottom: 16px;  
+}
+.matn{
+    font-size: 16px;
+    text-align: center;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+.hero{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    margin-bottom: 48px;
+}
+.zero{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 48px;
+    margin-bottom: 16px;
+}
+.bir{
+    box-shadow: 5px 5px 10px gray;
+    width: 320px;
+    height: 260px;
+}
+.btn3{
+    background-color: rgb(26, 154, 209);
+    color: white;
+    border-radius: 5px;
+    margin-left: 461px;
+    margin-right: 20px;
+    margin-bottom: 56px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+.edit{
+    margin-top: 40px;
+    margin-bottom: 56px;
+    display: flex;
+}
+h3{
+    text-align: center;
+}
+.matn2{
+    margin-left: 112px;
+    margin-right: 112px;
+}
+.rasm1{
+    margin-left: 58.6px;
+    margin-right: 58.6px;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+.rasm2{
+        margin-left: 48.94px;
+            margin-right: 48.94px;
+            margin-top: 24px;
+            margin-bottom: 16px;
+}
+.rasm3{
+        margin-left: 71.57px;
+            margin-right: 71.57px;
+            margin-top: 24px;
+            margin-bottom: 16px;
+}
+.rasm4{
+        margin-left: 70.55px;
+            margin-right: 70.55px;
+            margin-top: 24px;
+            margin-bottom: 16px;
+}
+.rasm5{
+        margin-left: 75.39px;
+            margin-right: 75.39px;
+            margin-top: 24px;
+            margin-bottom: 16px;
+}
+
+
+.xaqida{
+    text-align: center;
+}
+.ish{
+    margin-top: 56px;
+}
+
+.talablar{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 24px;
+    margin-bottom: 48px;
+}
+.aniqlab{
+    margin-top: 98px;
+    margin-bottom: 16px;
+    margin-left: -90px;
+}
+.nec{
+    margin-top: 114px;
+}
+.card4{
+    width: 300px;
+    height: 278px;
+}
+.www{
+    text-align: start;
+    margin-left: -90px;
+}
+.takliflar{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 48px;
+    margin-bottom: 48px;
+    flex-direction: row-reverse;
+}
+.ccc{
+    margin-top: 83.3px;
+    margin-right: 32px;
+    margin-left: -90px;
+}
+.loyiha{
+    display: flex;
+        justify-content: space-evenly;
+        margin-top: 48px;
+        margin-bottom: 48px;
+}
+.aaa{
+    margin-top: 83.3px;
+}
+.vaqt{
+    margin-left: -60px;
+}
+.sifat{
+        display: flex;
+            justify-content: space-evenly;
+            margin-top: 48px;
+            margin-bottom: 48px;
+            flex-direction: row-reverse;
+}
+.alo{
+    margin-top: 83.3px;
+    margin-left: -100px;
+}
+.miz{
+    margin-left: -20px;
+}
+.quvatlash{
+        display: flex;
+            justify-content: space-evenly;
+            margin-top: 48px;
+            margin-bottom: 48px;
+}
+.bor{
+    margin-top: 83.3px;
+    margin-left: 90px;
+}
+.quvat{
+    margin-left: -90px;
+}
+.buyurtma{
+    background-color: rgb(26, 154, 209);
+        color: white;
+        border-radius: 5px;
+            padding-left: 16px;
+                padding-right: 16px;
+                padding-top: 8px;
+                padding-bottom: 8px;
+    margin-left: 566px;
+    margin-right: 567px;
+    margin-bottom: 56px;
+    margin-top: 40px;
+    width: 167px;
+    height: 40px; 
+}
+
+.input{
+    background-color: #00BAFC;
+    height: 590px;
+}
+.ppx{
+    color: white;
+    text-align: center;
+    padding-top:  56px;
+    padding-bottom: 16px;
+}
+.inp{
+    text-align: center;
+    margin-top: 16px;
+    padding-bottom: 56px;
+    background-color: white;
+    width: 348px;
+    height: 350px;
+    margin-left: 476px;
+    margin-right: 476px;
+    margin-bottom: 56px;
+    border-radius: 10px;
+}
+.inpt{
+    border-radius: 5px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    width: 300px;
+    height: 56px;
+}
+.buy{
+        background-color: rgb(26, 154, 209);
+            color: white;
+            border-radius: 5px;
+            padding-left: 16px;
+            padding-right: 16px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+           m
+            margin-bottom: 56px;
+            margin-top: 40px;
+            width: 167px;
+            height: 40px;
+}
+.foter{
+    background-color: black;
+    color: white;
+    display: flex;
+}
+.asd{
+    font-size: 20px;
+    margin-left: -60px;
+    margin-top: 56px;
+
+}
+.qwe{
+    font-size: 16px;
+}
+.zxc{
+    font-size: 20px;
+    margin-left: 100px;
+    margin-top: 56px;
+}
+.qaz{
+    list-style: none;
+    flex-direction: column;
+    margin-left: 100px;
+    margin-top: 16px;
+    margin-bottom: 56px;
+}
+.wsx{
+    color: white;
+}
+.internet{
+    margin-left: 87px;
+    margin-top: 56px;
+}
+.telegram{
+    margin-top: 16px;
+}
